@@ -88,4 +88,8 @@ Flake8 на Python 3.10 для PR в `develop`.
 
 ### 4.3. Результат проверки
 
-[Вкладка Checks PR №5](https://github.com/miron46/lab_onboarding_Nechitailo/pull/5/checks).
+Задание `lint` для коммита `6d831ec` завершилось успешно.
+[Вкладка Checks PR №5](https://github.com/miron46/lab_onboarding_Nechitailo/pull/5/checks) ·
+[Успешный запуск GitHub Actions](https://github.com/miron46/lab_onboarding_Nechitailo/actions/runs/47053352989/job/144070533870).
+
+![Успешное выполнение Linter Check в GitHub Actions](docs/practice-7-checks.png)
